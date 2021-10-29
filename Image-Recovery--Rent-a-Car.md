@@ -10,7 +10,5 @@ otra. El valor de n es definido por el usuario antes de generar el grafo. La com
 de las aristas debe generarse de forma aleatoria. En cada ciudad se puede recargar el tanque de gasolina.
 
 
-**Descripción de estructuras de datos desarrolladas.**
 
-Se utilizó matrices debido a que se trabajó con imágenes, las cuales contienen cada pixel de la imagen.
 
