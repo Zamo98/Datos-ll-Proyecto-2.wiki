@@ -1,1 +1,1 @@
-* [Diagrama] (https://lucid.app/lucidchart/6c23235b-d37a-4baa-8440-24548783fd50/edit?beaconFlowId=30F1100112BEE7FA&invitationId=inv_f067d3b3-0297-4b5f-a145-1043a1c5b76f&page=0_0#)
+* [Diagrama](https://lucid.app/lucidchart/6c23235b-d37a-4baa-8440-24548783fd50/edit?beaconFlowId=30F1100112BEE7FA&invitationId=inv_f067d3b3-0297-4b5f-a145-1043a1c5b76f&page=0_0#)
